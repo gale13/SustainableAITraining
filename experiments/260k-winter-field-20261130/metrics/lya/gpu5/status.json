@@ -1,0 +1,22 @@
+{
+  "phase": "complete",
+  "pid": 1257676,
+  "gpu": 5,
+  "uuid": "GPU5",
+  "policy": "LYA",
+  "calendar_origin": "2026-01-01T07:00:00+08:00",
+  "unix": 1795779424.805513,
+  "tasks": 30,
+  "epochs": 120,
+  "totals": {
+    "seconds": 62990.12597704306,
+    "demand_j": 16936867.252999913,
+    "green_kwh": 2.6822124753773835,
+    "green_paid_cny": 0.0,
+    "cost_cny": 2.150293993861415,
+    "carbon_kg": 1.2328994631846306
+  },
+  "DWAE": 0.23435450844917868,
+  "within_DWAE": true,
+  "within_deadline": true
+}

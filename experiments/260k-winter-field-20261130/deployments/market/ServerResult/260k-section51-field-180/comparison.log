@@ -1,0 +1,80 @@
+{
+  "2026-01-01": {
+    "Market": {
+      "gpu": 0,
+      "gpu_uuid": "GPU0",
+      "hours": 6.212656261855219,
+      "demand_kwh": 3.5007964722221883,
+      "matched_green_kwh": 1.0502389416666569,
+      "cost_cny": 2.484006341211584,
+      "carbon_kg": 1.4938598706266721,
+      "DWAE": 0.23750175722112238,
+      "within_DWAE": true,
+      "within_deadline": true,
+      "energy_intervals": {
+        "counter": 46419
+      },
+      "completed_tasks": 30,
+      "completed_epochs": 120
+    },
+    "LYA": {
+      "gpu": 5,
+      "gpu_uuid": "GPU5",
+      "hours": 17.497257215845295,
+      "demand_kwh": 4.7046853480555315,
+      "matched_green_kwh": 2.6822124753773835,
+      "cost_cny": 2.150293993861415,
+      "carbon_kg": 1.2328994631846306,
+      "DWAE": 0.23435450844917868,
+      "within_DWAE": true,
+      "within_deadline": true,
+      "energy_intervals": {
+        "counter": 128519
+      },
+      "completed_tasks": 30,
+      "completed_epochs": 120
+    },
+    "carbon_saved_kg": 0.2609604074420415,
+    "reduction_pct": 17.468867902085687,
+    "seeds_initial_weights_and_epoch_orders_match": true
+  },
+  "2026-02-13": {
+    "Market": {
+      "gpu": 1,
+      "gpu_uuid": "GPU1",
+      "hours": 6.312500492648429,
+      "demand_kwh": 3.5574574977777957,
+      "matched_green_kwh": 1.067237249333328,
+      "cost_cny": 2.522496377742096,
+      "carbon_kg": 1.5180382634517426,
+      "DWAE": 0.2375178333147476,
+      "within_DWAE": true,
+      "within_deadline": true,
+      "energy_intervals": {
+        "counter": 47133
+      },
+      "completed_tasks": 30,
+      "completed_epochs": 120
+    },
+    "LYA": {
+      "gpu": 6,
+      "gpu_uuid": "GPU6",
+      "hours": 17.09134994582687,
+      "demand_kwh": 4.785146737222252,
+      "matched_green_kwh": 3.015992125117759,
+      "cost_cny": 2.027041623831321,
+      "carbon_kg": 1.0784766515389033,
+      "DWAE": 0.23468692773071909,
+      "within_DWAE": true,
+      "within_deadline": true,
+      "energy_intervals": {
+        "counter": 125590
+      },
+      "completed_tasks": 30,
+      "completed_epochs": 120
+    },
+    "carbon_saved_kg": 0.4395616119128394,
+    "reduction_pct": 28.955898049193852,
+    "seeds_initial_weights_and_epoch_orders_match": true
+  }
+}

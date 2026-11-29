@@ -1,0 +1,148 @@
+{
+  "verified_utc": "2026-11-29T06:21:36.645848+00:00",
+  "policies_in_run": [
+    "LYA",
+    "LYA"
+  ],
+  "workers": [
+    {
+      "gpu": 5,
+      "date": "2026-01-01",
+      "status": {
+        "phase": "complete",
+        "pid": 1257676,
+        "gpu": 5,
+        "uuid": "GPU5",
+        "policy": "LYA",
+        "calendar_origin": "2026-01-01T07:00:00+08:00",
+        "unix": 1795779424.805513,
+        "tasks": 30,
+        "epochs": 120,
+        "totals": {
+          "seconds": 62990.12597704306,
+          "demand_j": 16936867.252999913,
+          "green_kwh": 2.6822124753773835,
+          "green_paid_cny": 0.0,
+          "cost_cny": 2.150293993861415,
+          "carbon_kg": 1.2328994631846306
+        },
+        "DWAE": 0.23435450844917868,
+        "within_DWAE": true,
+        "within_deadline": true
+      },
+      "power_intervals": 128519,
+      "energy_methods": {
+        "counter": 128519
+      },
+      "max_interval_s": 0.5627437476068735,
+      "batches": {
+        "32": 86,
+        "512": 34
+      },
+      "validation_after_task_mean": 1.2954500109436682,
+      "task_cumulative_carbon_kg": [
+        0.099827,
+        0.1020967,
+        0.1021042,
+        0.1021091,
+        0.1021133,
+        0.1021151,
+        0.1021151,
+        0.1021178,
+        0.1021178,
+        0.102118,
+        0.102118,
+        0.102118,
+        0.1024774,
+        0.1024774,
+        0.1024835,
+        0.1027007,
+        0.1027029,
+        0.1028523,
+        0.1115395,
+        0.2143835,
+        0.3142777,
+        0.4165961,
+        0.5188527,
+        0.6208278,
+        0.7228906,
+        0.8251452,
+        0.9269514,
+        1.0290802,
+        1.1311029,
+        1.2328995
+      ],
+      "checks": "full workload, 30 completion markers, causal PV decisions, per-epoch carbon, DWAE and telemetry totals verified"
+    },
+    {
+      "gpu": 6,
+      "date": "2026-02-13",
+      "status": {
+        "phase": "complete",
+        "pid": 1257678,
+        "gpu": 6,
+        "uuid": "GPU6",
+        "policy": "LYA",
+        "calendar_origin": "2026-02-13T07:00:00+08:00",
+        "unix": 1795777965.2122433,
+        "tasks": 30,
+        "epochs": 120,
+        "totals": {
+          "seconds": 61528.85980497673,
+          "demand_j": 17226528.25400011,
+          "green_kwh": 3.015992125117759,
+          "green_paid_cny": 0.0,
+          "cost_cny": 2.027041623831321,
+          "carbon_kg": 1.0784766515389033
+        },
+        "DWAE": 0.23468692773071909,
+        "within_DWAE": true,
+        "within_deadline": true
+      },
+      "power_intervals": 125590,
+      "energy_methods": {
+        "counter": 125590
+      },
+      "max_interval_s": 0.5621436219662428,
+      "batches": {
+        "32": 80,
+        "512": 40
+      },
+      "validation_after_task_mean": 1.2967168605579045,
+      "task_cumulative_carbon_kg": [
+        0.1031208,
+        0.1031734,
+        0.1031762,
+        0.1031762,
+        0.1031805,
+        0.1031805,
+        0.1031805,
+        0.1031805,
+        0.1031894,
+        0.1031909,
+        0.1031912,
+        0.1031912,
+        0.1031937,
+        0.1031937,
+        0.1031943,
+        0.1031943,
+        0.1031943,
+        0.1032101,
+        0.1032101,
+        0.1032101,
+        0.1322109,
+        0.2365954,
+        0.3409906,
+        0.4463685,
+        0.5517246,
+        0.6573925,
+        0.7626891,
+        0.8678906,
+        0.9730115,
+        1.0784767
+      ],
+      "checks": "full workload, 30 completion markers, causal PV decisions, per-epoch carbon, DWAE and telemetry totals verified"
+    }
+  ],
+  "paired_initializations_and_epoch_orders": true
+}

@@ -1,0 +1,16 @@
+{
+  "files_compared_byte_for_byte_to_server": {
+    "epochs.jsonl": 4,
+    "power.csv": 4,
+    "checkpoint.pt": 120,
+    "complete.json": 120,
+    "initial.json": 120
+  },
+  "complete_field_trajectories": 4,
+  "tasks": 120,
+  "epochs": 480,
+  "all_four_same_date_seed_weight_order_and_meter_audits_passed": true,
+  "offline_recomputed_comparison_identical_to_published_json": true,
+  "paper_png_reproduced_byte_for_byte": true,
+  "sha256_paper_pdf": "d9d6418b3bdc5c3aff7480b67955b8101faafbb3d3fae800356c40b49075be28"
+}

@@ -1,0 +1,97 @@
+{
+  "utc": "2026-11-26T18:08:00.699158+00:00",
+  "launch": [
+    "4 32 boundary settlement and calendar OK",
+    "4 32 boundary settlement and calendar OK",
+    "Started 5 LYA 1257676",
+    "Started 6 LYA 1257678"
+  ],
+  "workers": [
+    {
+      "job": {
+        "gpu": 5,
+        "uuid": "GPU5",
+        "policy": "LYA",
+        "pid": 1257676,
+        "calendar": "2026-01-01"
+      },
+      "status": {
+        "phase": "training",
+        "pid": 1257676,
+        "gpu": 5,
+        "uuid": "GPU5",
+        "policy": "LYA",
+        "calendar_origin": "2026-01-01T07:00:00+08:00",
+        "unix": 1795716465.9051855,
+        "task": 1,
+        "epoch": 1,
+        "batch": 32,
+        "calendar_s": 25231.323353167623,
+        "sequences_done": 165216,
+        "mean_loss": 2.528908023256076,
+        "energy_j": 7224.302999999999,
+        "cost_cny": 0.0005478303550372582,
+        "carbon_kg": 0.0012233153079999998
+      },
+      "tasks": 30,
+      "epochs": 120,
+      "seed_range": [
+        1337,
+        1366
+      ],
+      "initial_hash": "3022af6189adfe4a4ff5ea228c34b928346a06a346f017330e23ef8a63dc6f21",
+      "initial_validation_loss": 6.240465566987881,
+      "latest_power": {
+        "calendar_s": "25245.7457753513",
+        "nvml_power_w": "229.488",
+        "nvml_energy_mj": "58347261",
+        "energy_method": "counter"
+      },
+      "owned": true,
+      "log": []
+    },
+    {
+      "job": {
+        "gpu": 6,
+        "uuid": "GPU6",
+        "policy": "LYA",
+        "pid": 1257678,
+        "calendar": "2026-02-13"
+      },
+      "status": {
+        "phase": "training",
+        "pid": 1257678,
+        "gpu": 6,
+        "uuid": "GPU6",
+        "policy": "LYA",
+        "calendar_origin": "2026-02-13T07:00:00+08:00",
+        "unix": 1795716467.5791981,
+        "task": 1,
+        "epoch": 1,
+        "batch": 32,
+        "calendar_s": 25231.287141969427,
+        "sequences_done": 153216,
+        "mean_loss": 2.5936879376221817,
+        "energy_j": 7122.733,
+        "cost_cny": 0.00053932366241027,
+        "carbon_kg": 0.0011935394763232486
+      },
+      "tasks": 30,
+      "epochs": 120,
+      "seed_range": [
+        1337,
+        1366
+      ],
+      "initial_hash": "3022af6189adfe4a4ff5ea228c34b928346a06a346f017330e23ef8a63dc6f21",
+      "initial_validation_loss": 6.240465562798151,
+      "latest_power": {
+        "calendar_s": "25244.222504016012",
+        "nvml_power_w": "225.389",
+        "nvml_energy_mj": "100054180",
+        "energy_method": "counter"
+      },
+      "owned": true,
+      "log": []
+    }
+  ]
+}

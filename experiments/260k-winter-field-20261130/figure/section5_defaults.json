@@ -1,0 +1,17 @@
+{
+  "sections": ["5.1","5.2","5.3"],
+  "pv_percent": 100,
+  "pv_scale": 5.9898252281647135,
+  "reference_gpu_W": 551.4333463307768,
+  "calibration_mean_raw_pv_W": 92.06167547892483,
+  "pv_source": "PVDatabase inverter 1",
+  "timezone": "Asia/Shanghai",
+  "default_start_hour": 0,
+  "tasks": 30,
+  "epochs_per_task": 4,
+  "section51_policies": ["Grid","Market","Market+DR","LYA"],
+  "section51_figure": "260k-section51-pv100/figures/section51_carbon.pdf",
+  "section52_figure": "260k-sections52-53-pv100/figures/figure8_pv100.pdf",
+  "section53_V_figure": "260k-sections52-53-pv100/figures/figure9_V_pv100.pdf",
+  "section53_weight_figure": "260k-sections52-53-pv100/figures/figure9_weights_pv100.pdf"
+}

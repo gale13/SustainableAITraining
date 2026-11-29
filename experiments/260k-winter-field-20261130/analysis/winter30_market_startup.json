@@ -1,0 +1,64 @@
+{
+  "checked_utc": "2026-11-29T06:41:30.104930+00:00",
+  "server_directory": "/data/experiments/section51-market-winter30-20261129/ServerResult/260k-section51-field-180",
+  "workers": [
+    {
+      "job": {
+        "gpu": 0,
+        "uuid": "GPU0",
+        "policy": "Market",
+        "pid": 2350613,
+        "calendar": "2026-01-01"
+      },
+      "status": {
+        "phase": "training",
+        "pid": 2350613,
+        "gpu": 0,
+        "uuid": "GPU0",
+        "policy": "Market",
+        "calendar_origin": "2026-01-01T07:00:00+08:00",
+        "unix": 1795934484.1075203,
+        "task": 1,
+        "epoch": 2,
+        "batch": 128,
+        "calendar_s": 25387.10328162089,
+        "sequences_done": 0
+      },
+      "completed_epochs": 1,
+      "run_matched": true,
+      "initial_weights_match": true,
+      "first_epoch_verified": true,
+      "last_epoch_seconds": 187.03197268210351,
+      "mean_epoch_seconds": 187.03197268210351
+    },
+    {
+      "job": {
+        "gpu": 1,
+        "uuid": "GPU1",
+        "policy": "Market",
+        "pid": 2350614,
+        "calendar": "2026-02-13"
+      },
+      "status": {
+        "phase": "training",
+        "pid": 2350614,
+        "gpu": 1,
+        "uuid": "GPU1",
+        "policy": "Market",
+        "calendar_origin": "2026-02-13T07:00:00+08:00",
+        "unix": 1795934486.3621433,
+        "task": 1,
+        "epoch": 2,
+        "batch": 128,
+        "calendar_s": 25388.38133654371,
+        "sequences_done": 0
+      },
+      "completed_epochs": 1,
+      "run_matched": true,
+      "initial_weights_match": true,
+      "first_epoch_verified": true,
+      "last_epoch_seconds": 188.29540356621146,
+      "mean_epoch_seconds": 188.29540356621146
+    }
+  ]
+}

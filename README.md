@@ -1,5 +1,9 @@
 # Sustainable AI Training — profiling experiments
 
+## Section 5.1 winter field experiment
+
+[Four real GPU runs, code, verified emissions and paper figure](experiments/260k-winter-field-20261130/README.md) · [Raw telemetry and 120 checkpoints](https://github.com/gale13/SustainableAITraining/releases/tag/section51_winter_field_2026_11_30)
+
 ## Current paper experiments: Sections 5.2 and 5.3 (2026-11-25)
 
 [**Three current figures, experiment code and results**](experiments/260k-sections52-53-20261125/README.md) · [**Full reproducibility archive**](https://github.com/gale13/SustainableAITraining/releases/tag/sections52_53_2026_11_25)

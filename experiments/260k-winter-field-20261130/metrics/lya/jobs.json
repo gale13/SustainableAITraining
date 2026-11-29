@@ -1,0 +1,19 @@
+{
+  "started": 1795716370.4704592,
+  "jobs": [
+    {
+      "gpu": 5,
+      "uuid": "GPU5",
+      "policy": "LYA",
+      "pid": 1257676,
+      "calendar": "2026-01-01"
+    },
+    {
+      "gpu": 6,
+      "uuid": "GPU6",
+      "policy": "LYA",
+      "pid": 1257678,
+      "calendar": "2026-02-13"
+    }
+  ]
+}
