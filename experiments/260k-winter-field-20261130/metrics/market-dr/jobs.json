@@ -1,0 +1,33 @@
+{
+  "started": 1795974605.5076818,
+  "jobs": [
+    {
+      "gpu": 0,
+      "uuid": "GPU0",
+      "policy": "Market+DR (PV)",
+      "pid": 2596224,
+      "calendar": "2026-01-01"
+    },
+    {
+      "gpu": 1,
+      "uuid": "GPU1",
+      "policy": "Market+DR (PV)",
+      "pid": 2596225,
+      "calendar": "2026-02-13"
+    },
+    {
+      "gpu": 2,
+      "uuid": "GPU2",
+      "policy": "Market+DR (firm)",
+      "pid": 2596226,
+      "calendar": "2026-01-01"
+    },
+    {
+      "gpu": 3,
+      "uuid": "GPU3",
+      "policy": "Market+DR (firm)",
+      "pid": 2596227,
+      "calendar": "2026-02-13"
+    }
+  ]
+}

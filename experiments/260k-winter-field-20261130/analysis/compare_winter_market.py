@@ -95,9 +95,11 @@ def compare(market_results, lya_results):
     return output
 
 
-def wait_for_workers(root):
+def wait_for_workers(root, expected=None):
     jobs = read(root / "jobs.json")["jobs"]
-    assert {(job["gpu"], job["policy"]) for job in jobs} == {(0, "Market"), (1, "Market")}
+    if expected is None:
+        expected = {(0, "Market"), (1, "Market")}
+    assert {(job["gpu"], job["policy"]) for job in jobs} == expected
     while True:
         finished = 0
         for job in jobs:

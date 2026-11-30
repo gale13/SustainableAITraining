@@ -1,0 +1,86 @@
+{
+  "unix": 1795974904.7939284,
+  "workers": [
+    {
+      "gpu": 0,
+      "date": "2026-01-01",
+      "policy": "Market+DR (PV)",
+      "phase": "training",
+      "task": 1,
+      "epoch": 2,
+      "batch": 128,
+      "sequences": 0,
+      "pid": 2596224,
+      "device_processes": [
+        "GPU0, 2596224"
+      ],
+      "workload_verified": true,
+      "first_weights_match": true,
+      "completed_epochs": 1,
+      "verified_first_epoch": {
+        "batch": 128,
+        "procured_fraction": 0.0,
+        "energy_j": 105763.91899999994,
+        "carbon_kg": 0.01790935695066666
+      }
+    },
+    {
+      "gpu": 1,
+      "date": "2026-02-13",
+      "policy": "Market+DR (PV)",
+      "phase": "training",
+      "task": 1,
+      "epoch": 2,
+      "batch": 128,
+      "sequences": 0,
+      "pid": 2596225,
+      "device_processes": [
+        "GPU1, 2596225"
+      ],
+      "workload_verified": true,
+      "first_weights_match": true,
+      "completed_epochs": 1,
+      "verified_first_epoch": {
+        "batch": 128,
+        "procured_fraction": 0.1848105826082495,
+        "energy_j": 108702.591,
+        "carbon_kg": 0.017659587386283034
+      }
+    },
+    {
+      "gpu": 2,
+      "date": "2026-01-01",
+      "policy": "Market+DR (firm)",
+      "phase": "training",
+      "task": 1,
+      "epoch": 1,
+      "batch": 32,
+      "sequences": 1174848,
+      "pid": 2596226,
+      "device_processes": [
+        "GPU2, 2596226"
+      ],
+      "workload_verified": true,
+      "first_weights_match": true,
+      "completed_epochs": 0
+    },
+    {
+      "gpu": 3,
+      "date": "2026-02-13",
+      "policy": "Market+DR (firm)",
+      "phase": "training",
+      "task": 1,
+      "epoch": 1,
+      "batch": 32,
+      "sequences": 1190528,
+      "pid": 2596227,
+      "device_processes": [
+        "GPU3, 2596227"
+      ],
+      "workload_verified": true,
+      "first_weights_match": true,
+      "completed_epochs": 0
+    }
+  ],
+  "comparison_log": ""
+}

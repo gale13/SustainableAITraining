@@ -1,0 +1,29 @@
+{
+  "dates": [
+    "2026-01-01",
+    "2026-02-13"
+  ],
+  "new_gpu_runs": 4,
+  "new_completed_tasks": 120,
+  "new_completed_epochs": 480,
+  "original_server_files_hashed": 431,
+  "byte_identical_to_original_files": {
+    "epochs.jsonl": 4,
+    "power.csv": 4,
+    "checkpoint.pt": 120,
+    "complete.json": 120,
+    "initial.json": 120
+  },
+  "hardware_counter_intervals": {
+    "2026-01-01": {
+      "Market+DR (PV)": 50207,
+      "Market+DR (firm)": 50624
+    },
+    "2026-02-13": {
+      "Market+DR (PV)": 50415,
+      "Market+DR (firm)": 49793
+    }
+  },
+  "archive_checksums_verified_after_extraction": true,
+  "both_comparisons_and_table_reproduced_byte_for_byte": true
+}

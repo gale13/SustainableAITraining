@@ -1,0 +1,1034 @@
+{
+  "schema_version": "1.0.0",
+  "calibrated_on": "2026-11-25",
+  "currency": "CNY",
+  "timezone": "Asia/Shanghai",
+  "use": "Section 5.1 real-training energy accounting benchmarks",
+  "geographic_basis": "Shenzhen public industrial benchmark, not university invoice",
+  "tariff_profile": "high_demand_10kv_high_meter_first_tier",
+  "tariff_reference_month": "2026-11",
+  "tariff_status": "derived_research_benchmark_not_invoice",
+  "default_pv_lcoe_id": "pv.lcoe_default",
+  "parameters": [
+    {
+      "id": "grid.energy",
+      "label": "代理购电电能量价",
+      "value": 0.491,
+      "unit": "CNY/kWh",
+      "group": "电价",
+      "evidence_type": "published",
+      "source_ids": [
+        "S04"
+      ],
+      "period": "2026-11",
+      "scope": "广东省统一代理购电",
+      "note": "含居民农业新增损益；不是到户总价",
+      "formula": null
+    },
+    {
+      "id": "grid.td",
+      "label": "深圳输配电量价",
+      "value": 0.1304,
+      "unit": "CNY/kWh",
+      "group": "电价",
+      "evidence_type": "published",
+      "source_ids": [
+        "S03"
+      ],
+      "period": "2026-08起",
+      "scope": "3001 kVA及以上、10 kV高供高计、每月每kW用电≤400 kWh",
+      "note": "含上网环节线损与基期交叉补贴，不再另加2.11%线损费",
+      "formula": null
+    },
+    {
+      "id": "grid.system",
+      "label": "系统运行费折价",
+      "value": 0.0654,
+      "unit": "CNY/kWh",
+      "group": "电价",
+      "evidence_type": "published",
+      "source_ids": [
+        "S04"
+      ],
+      "period": "2026-11",
+      "scope": "广东省公共费用分摊",
+      "note": "含辅助服务、抽蓄容量、煤气电容量、新能源机制价差四项",
+      "formula": null
+    },
+    {
+      "id": "grid.fund.water",
+      "label": "重大水利工程基金",
+      "value": 0.00196875,
+      "unit": "CNY/kWh",
+      "group": "电价",
+      "evidence_type": "published",
+      "source_ids": [
+        "S04"
+      ],
+      "period": "2026-11表",
+      "scope": "工商业",
+      "note": "原单位为0.196875分/kWh",
+      "formula": null
+    },
+    {
+      "id": "grid.fund.resettlement",
+      "label": "水库移民后期扶持基金",
+      "value": 0.0067,
+      "unit": "CNY/kWh",
+      "group": "电价",
+      "evidence_type": "published",
+      "source_ids": [
+        "S04"
+      ],
+      "period": "2026-11表",
+      "scope": "工商业",
+      "note": "",
+      "formula": null
+    },
+    {
+      "id": "grid.fund.renewable",
+      "label": "可再生能源附加",
+      "value": 0.019,
+      "unit": "CNY/kWh",
+      "group": "电价",
+      "evidence_type": "published",
+      "source_ids": [
+        "S04"
+      ],
+      "period": "2026-11表",
+      "scope": "工商业",
+      "note": "",
+      "formula": null
+    },
+    {
+      "id": "grid.funds",
+      "label": "基金及附加合计",
+      "value": 0.02766875,
+      "unit": "CNY/kWh",
+      "group": "电价",
+      "evidence_type": "derived",
+      "source_ids": [
+        "S04"
+      ],
+      "period": "2026-11",
+      "scope": "固定附加；不随峰谷倍率放大",
+      "note": "",
+      "formula": "0.00196875+0.0067+0.019"
+    },
+    {
+      "id": "grid.peak_ratio",
+      "label": "高峰比价",
+      "value": 1.5102,
+      "unit": "ratio",
+      "group": "电价",
+      "evidence_type": "published",
+      "source_ids": [
+        "S02"
+      ],
+      "period": "2022-02起",
+      "scope": "所选高需求10 kV高供高计第一档",
+      "note": "",
+      "formula": null
+    },
+    {
+      "id": "grid.valley_ratio",
+      "label": "低谷比价",
+      "value": 0.3572,
+      "unit": "ratio",
+      "group": "电价",
+      "evidence_type": "published",
+      "source_ids": [
+        "S02"
+      ],
+      "period": "2022-02起",
+      "scope": "同上",
+      "note": "",
+      "formula": null
+    },
+    {
+      "id": "grid.critical_multiplier",
+      "label": "尖峰相对高峰倍率",
+      "value": 1.25,
+      "unit": "ratio",
+      "group": "电价",
+      "evidence_type": "published",
+      "source_ids": [
+        "S01"
+      ],
+      "period": "2022-02起",
+      "scope": "执行尖峰政策的工业用户；7–9月或规定的高温日",
+      "note": "",
+      "formula": null
+    },
+    {
+      "id": "grid.demand",
+      "label": "需量基本电价",
+      "value": 42,
+      "unit": "CNY/(kW month)",
+      "group": "电价",
+      "evidence_type": "published",
+      "source_ids": [
+        "S03"
+      ],
+      "period": "2026-08起",
+      "scope": "所选第二类工商业",
+      "note": "与容量计费按适用合同选择；不是每epoch加42元",
+      "formula": null
+    },
+    {
+      "id": "grid.capacity",
+      "label": "容量基本电价",
+      "value": 32,
+      "unit": "CNY/(kVA month)",
+      "group": "电价",
+      "evidence_type": "published",
+      "source_ids": [
+        "S03"
+      ],
+      "period": "2026-08起",
+      "scope": "所选第二类工商业",
+      "note": "只计电量费的论文结果应明确排除月基本费",
+      "formula": null
+    },
+    {
+      "id": "grid.flat",
+      "label": "平段研究基准价",
+      "value": 0.71446875,
+      "unit": "CNY/kWh",
+      "group": "推导电价",
+      "evidence_type": "derived",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "period": "固定2026-11费用基期",
+      "scope": "深圳所选用户类别的公开参数推导价",
+      "note": "非深圳11月官方到户表逐格抄录；保留精确计算，不仿造账单取整",
+      "formula": "(energy+td+system)*1+funds"
+    },
+    {
+      "id": "grid.peak",
+      "label": "高峰研究基准价",
+      "value": 1.06487411,
+      "unit": "CNY/kWh",
+      "group": "推导电价",
+      "evidence_type": "derived",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "period": "固定2026-11费用基期",
+      "scope": "深圳所选用户类别的公开参数推导价",
+      "note": "非深圳11月官方到户表逐格抄录；保留精确计算，不仿造账单取整",
+      "formula": "(energy+td+system)*1.5102+funds"
+    },
+    {
+      "id": "grid.valley",
+      "label": "低谷研究基准价",
+      "value": 0.27299371,
+      "unit": "CNY/kWh",
+      "group": "推导电价",
+      "evidence_type": "derived",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "period": "固定2026-11费用基期",
+      "scope": "深圳所选用户类别的公开参数推导价",
+      "note": "非深圳11月官方到户表逐格抄录；保留精确计算，不仿造账单取整",
+      "formula": "(energy+td+system)*0.3572+funds"
+    },
+    {
+      "id": "grid.critical",
+      "label": "尖峰研究基准价",
+      "value": 1.32417545,
+      "unit": "CNY/kWh",
+      "group": "推导电价",
+      "evidence_type": "derived",
+      "source_ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "period": "固定2026-11费用基期",
+      "scope": "深圳所选用户类别的公开参数推导价",
+      "note": "非深圳11月官方到户表逐格抄录；保留精确计算，不仿造账单取整",
+      "formula": "(energy+td+system)*1.5102*1.25+funds"
+    },
+    {
+      "id": "carbon.grid_guangdong",
+      "label": "广东电网位置法CO2因子",
+      "value": 0.4419,
+      "unit": "kg CO2/kWh",
+      "group": "排放",
+      "evidence_type": "published",
+      "source_ids": [
+        "S06",
+        "S07"
+      ],
+      "period": "数据2023",
+      "scope": "省级年均用电间接CO2",
+      "note": "主位置法指标；全天恒定，不是边际排放因子",
+      "formula": null
+    },
+    {
+      "id": "carbon.grid_south",
+      "label": "南方区域CO2因子",
+      "value": 0.4042,
+      "unit": "kg CO2/kWh",
+      "group": "排放",
+      "evidence_type": "published",
+      "source_ids": [
+        "S06"
+      ],
+      "period": "数据2023",
+      "scope": "南方区域年均",
+      "note": "区域敏感性；不与广东值混用",
+      "formula": null
+    },
+    {
+      "id": "carbon.grid_national",
+      "label": "全国平均CO2因子",
+      "value": 0.5306,
+      "unit": "kg CO2/kWh",
+      "group": "排放",
+      "evidence_type": "published",
+      "source_ids": [
+        "S06"
+      ],
+      "period": "数据2023",
+      "scope": "全国年均",
+      "note": "参考值，不作为深圳主值",
+      "formula": null
+    },
+    {
+      "id": "carbon.market_residual",
+      "label": "扣除市场化非化石电量后的全国因子",
+      "value": 0.6096,
+      "unit": "kg CO2/kWh",
+      "group": "排放",
+      "evidence_type": "published",
+      "source_ids": [
+        "S06",
+        "S07"
+      ],
+      "period": "数据2023",
+      "scope": "市场法未匹配外购电量",
+      "note": "并列市场法场景用；不是广东小时碳强度",
+      "formula": null
+    },
+    {
+      "id": "carbon.pv_operational",
+      "label": "PV直接运行CO2",
+      "value": 0,
+      "unit": "kg CO2/kWh",
+      "group": "排放",
+      "evidence_type": "boundary_convention",
+      "source_ids": [
+        "S07",
+        "S14"
+      ],
+      "period": "运行核算口径",
+      "scope": "无燃料燃烧的光伏发电",
+      "note": "只指直接运行排放；不代表生命周期零排放",
+      "formula": null
+    },
+    {
+      "id": "carbon.pv_lifecycle",
+      "label": "光伏生命周期碳足迹",
+      "value": 0.052,
+      "unit": "kg CO2e/kWh",
+      "group": "排放",
+      "evidence_type": "published",
+      "source_ids": [
+        "S08"
+      ],
+      "period": "数据2024",
+      "scope": "全国光伏发电类型平均",
+      "note": "中国行业代理值，不是本校光伏组件EPD",
+      "formula": null
+    },
+    {
+      "id": "carbon.grid_lifecycle_national",
+      "label": "全国电力生命周期碳足迹",
+      "value": 0.5777,
+      "unit": "kg CO2e/kWh",
+      "group": "排放",
+      "evidence_type": "published",
+      "source_ids": [
+        "S08",
+        "S09"
+      ],
+      "period": "数据2024",
+      "scope": "全国电力平均",
+      "note": "只用于生命周期敏感性；不是广东省LCA；不再加输配电因子",
+      "formula": null
+    },
+    {
+      "id": "carbon.td_lifecycle_excl_losses",
+      "label": "输配电碳足迹（不含线损）",
+      "value": 0.0046,
+      "unit": "kg CO2e/kWh",
+      "group": "排放",
+      "evidence_type": "published",
+      "source_ids": [
+        "S08",
+        "S09"
+      ],
+      "period": "数据2024",
+      "scope": "全国输配电环节",
+      "note": "参考构成项，不重复叠加到0.5777",
+      "formula": null
+    },
+    {
+      "id": "carbon.td_lifecycle_incl_losses",
+      "label": "输配电碳足迹（含线损）",
+      "value": 0.0327,
+      "unit": "kg CO2e/kWh",
+      "group": "排放",
+      "evidence_type": "published",
+      "source_ids": [
+        "S08",
+        "S09"
+      ],
+      "period": "数据2024",
+      "scope": "全国输配电环节",
+      "note": "同上",
+      "formula": null
+    },
+    {
+      "id": "pv.lcoe_1000h",
+      "label": "分布式PV LCOE（1000 h/年）",
+      "value": 0.234,
+      "unit": "CNY/kWh",
+      "group": "PV成本",
+      "evidence_type": "published_model_estimate",
+      "source_ids": [
+        "S10"
+      ],
+      "period": "2025基期",
+      "scope": "中国工商业分布式、全投资模型",
+      "note": "协会模型结果；不是政府定价或深圳电站实际审计成本",
+      "formula": null
+    },
+    {
+      "id": "pv.lcoe_1200h",
+      "label": "分布式PV LCOE（1200 h/年）",
+      "value": 0.198,
+      "unit": "CNY/kWh",
+      "group": "PV成本",
+      "evidence_type": "published_model_estimate",
+      "source_ids": [
+        "S10"
+      ],
+      "period": "2025基期",
+      "scope": "中国工商业分布式、全投资模型",
+      "note": "协会模型结果；不是政府定价或深圳电站实际审计成本",
+      "formula": null
+    },
+    {
+      "id": "pv.lcoe_1500h",
+      "label": "分布式PV LCOE（1500 h/年）",
+      "value": 0.147,
+      "unit": "CNY/kWh",
+      "group": "PV成本",
+      "evidence_type": "published_model_estimate",
+      "source_ids": [
+        "S10"
+      ],
+      "period": "2025基期",
+      "scope": "中国工商业分布式、全投资模型",
+      "note": "协会模型结果；不是政府定价或深圳电站实际审计成本",
+      "formula": null
+    },
+    {
+      "id": "pv.lcoe_1800h",
+      "label": "分布式PV LCOE（1800 h/年）",
+      "value": 0.137,
+      "unit": "CNY/kWh",
+      "group": "PV成本",
+      "evidence_type": "published_model_estimate",
+      "source_ids": [
+        "S10"
+      ],
+      "period": "2025基期",
+      "scope": "中国工商业分布式、全投资模型",
+      "note": "协会模型结果；不是政府定价或深圳电站实际审计成本",
+      "formula": null
+    },
+    {
+      "id": "pv.lcoe_default",
+      "label": "实验采用的PV分摊成本",
+      "value": 0.234,
+      "unit": "CNY/kWh",
+      "group": "PV成本",
+      "evidence_type": "adopted_benchmark",
+      "source_ids": [
+        "S10"
+      ],
+      "period": "2025基期成本",
+      "scope": "选择协会1000 h情景",
+      "note": "保守低利用小时基准；同时报告1200 h的0.198敏感性，不反推有利于算法的成本",
+      "formula": null
+    },
+    {
+      "id": "pv.capex",
+      "label": "工商业分布式PV初始投资",
+      "value": 2.59,
+      "unit": "CNY/W",
+      "group": "PV成本",
+      "evidence_type": "published",
+      "source_ids": [
+        "S10"
+      ],
+      "period": "2025",
+      "scope": "全国行业平均",
+      "note": "与LCOE择一使用，不能再按每kWh叠加CAPEX",
+      "formula": null
+    },
+    {
+      "id": "pv.om",
+      "label": "分布式PV基础运维",
+      "value": 0.046,
+      "unit": "CNY/(W year)",
+      "group": "PV成本",
+      "evidence_type": "published",
+      "source_ids": [
+        "S10"
+      ],
+      "period": "2025",
+      "scope": "全国行业平均",
+      "note": "不含计入固定资产更换的支出；不能直接写成元/kWh",
+      "formula": null
+    },
+    {
+      "id": "pv.model_discount",
+      "label": "CPIA LCOE折现率",
+      "value": 0.05,
+      "unit": "fraction/year",
+      "group": "PV成本",
+      "evidence_type": "source_model_assumption",
+      "source_ids": [
+        "S10"
+      ],
+      "period": "脚注16",
+      "scope": "用于解释已发布LCOE",
+      "note": "非服务器用户借款利率",
+      "formula": null
+    },
+    {
+      "id": "pv.model_lifetime",
+      "label": "CPIA模型运营期",
+      "value": 25,
+      "unit": "year",
+      "group": "PV成本",
+      "evidence_type": "source_model_assumption",
+      "source_ids": [
+        "S10"
+      ],
+      "period": "脚注16",
+      "scope": "用于解释已发布LCOE",
+      "note": "",
+      "formula": null
+    },
+    {
+      "id": "pv.model_salvage",
+      "label": "CPIA模型残值率",
+      "value": 0.05,
+      "unit": "fraction",
+      "group": "PV成本",
+      "evidence_type": "source_model_assumption",
+      "source_ids": [
+        "S10"
+      ],
+      "period": "脚注16",
+      "scope": "用于解释已发布LCOE",
+      "note": "",
+      "formula": null
+    },
+    {
+      "id": "pv.local_example_yield",
+      "label": "深圳项目预期等效年发电小时",
+      "value": 1076.923076923077,
+      "unit": "h/year",
+      "group": "PV成本",
+      "evidence_type": "derived_context_only",
+      "source_ids": [
+        "S16"
+      ],
+      "period": "2025报道",
+      "scope": "宝安老虎坑13 MW项目",
+      "note": "由公开预期发电量除装机得到；非实测完整年、非屋顶项目、非学校电站",
+      "formula": "14000000 kWh / 13000 kW"
+    },
+    {
+      "id": "green.energy",
+      "label": "年度绿电电能量成交均价",
+      "value": 0.3722,
+      "unit": "CNY/kWh",
+      "group": "绿电与绿证",
+      "evidence_type": "published",
+      "source_ids": [
+        "S11"
+      ],
+      "period": "2026年度交易",
+      "scope": "广东批发年度双边协商",
+      "note": "原值372.2厘；非全包到户价，非实时/小时报价",
+      "formula": null
+    },
+    {
+      "id": "green.environment",
+      "label": "年度绿电环境价值均价",
+      "value": 0.0049,
+      "unit": "CNY/kWh",
+      "group": "绿电与绿证",
+      "evidence_type": "published",
+      "source_ids": [
+        "S11"
+      ],
+      "period": "2026年度交易",
+      "scope": "广东批发年度双边协商",
+      "note": "原值4.9厘；不能与单独绿证价格重复收费",
+      "formula": null
+    },
+    {
+      "id": "green.bundled_wholesale",
+      "label": "绿电电能量加环境价值",
+      "value": 0.3771,
+      "unit": "CNY/kWh",
+      "group": "绿电与绿证",
+      "evidence_type": "derived",
+      "source_ids": [
+        "S11"
+      ],
+      "period": "2026年度交易",
+      "scope": "报价基准组合",
+      "note": "两个公布均价相加；不声称是同一个用户合同的实际加权均价",
+      "formula": "0.3722+0.0049"
+    },
+    {
+      "id": "green.delivered_flat_reference",
+      "label": "绿电含同口径送电费用的平段参考",
+      "value": 0.60056875,
+      "unit": "CNY/kWh",
+      "group": "绿电与绿证",
+      "evidence_type": "derived_scenario",
+      "source_ids": [
+        "S03",
+        "S04",
+        "S11"
+      ],
+      "period": "年度绿电基准+2026-11公共费用",
+      "scope": "用于费用构成展示",
+      "note": "未计售电服务费和偏差结算，非可签约全包PPA；不自动进入正式策略实验",
+      "formula": "0.3722+0.0049+0.1304+0.0654+0.02766875"
+    },
+    {
+      "id": "gec.kwh_per_certificate",
+      "label": "每个绿证对应电量",
+      "value": 1000,
+      "unit": "kWh/certificate",
+      "group": "绿电与绿证",
+      "evidence_type": "published_rule",
+      "source_ids": [
+        "S13"
+      ],
+      "period": "现行细则",
+      "scope": "绿证计量单位",
+      "note": "",
+      "formula": null
+    },
+    {
+      "id": "gec.price_vintage_2024",
+      "label": "2024年电量绿证交易均价",
+      "value": 0.56,
+      "unit": "CNY/certificate",
+      "group": "绿电与绿证",
+      "evidence_type": "published",
+      "source_ids": [
+        "S12"
+      ],
+      "period": "交易2026-09",
+      "scope": "全国单独交易，按生产年区分",
+      "note": "历史生产年不能因便宜就用于2026年度匹配；遵守对应生产年度核销规则",
+      "formula": null
+    },
+    {
+      "id": "gec.price_vintage_2025",
+      "label": "2025年电量绿证交易均价",
+      "value": 1.6,
+      "unit": "CNY/certificate",
+      "group": "绿电与绿证",
+      "evidence_type": "published",
+      "source_ids": [
+        "S12"
+      ],
+      "period": "交易2026-09",
+      "scope": "全国单独交易，按生产年区分",
+      "note": "历史生产年不能因便宜就用于2026年度匹配；遵守对应生产年度核销规则",
+      "formula": null
+    },
+    {
+      "id": "gec.price_vintage_2026",
+      "label": "2026年电量绿证交易均价",
+      "value": 6.16,
+      "unit": "CNY/certificate",
+      "group": "绿电与绿证",
+      "evidence_type": "published",
+      "source_ids": [
+        "S12"
+      ],
+      "period": "交易2026-09",
+      "scope": "全国单独交易，按生产年区分",
+      "note": "历史生产年不能因便宜就用于2026年度匹配；遵守对应生产年度核销规则",
+      "formula": null
+    },
+    {
+      "id": "gec.price_per_kwh_2026",
+      "label": "2026年电量绿证单位成本",
+      "value": 0.00616,
+      "unit": "CNY/kWh",
+      "group": "绿电与绿证",
+      "evidence_type": "derived",
+      "source_ids": [
+        "S12",
+        "S13",
+        "S14"
+      ],
+      "period": "交易2026-09、生产2026",
+      "scope": "按电量分摊的参考",
+      "note": "小实验实际购证需按整数张；单独绿证只买属性、不含电能",
+      "formula": "6.16/1000"
+    },
+    {
+      "id": "missing.site_bill",
+      "label": "学校实际到户价",
+      "value": null,
+      "unit": "CNY/kWh",
+      "group": "待实测或待合同",
+      "evidence_type": "unavailable",
+      "source_ids": [
+        "S05"
+      ],
+      "period": "未标定",
+      "scope": "需学校用户类别、电压及账单",
+      "note": "不得将空值当成0",
+      "formula": null
+    },
+    {
+      "id": "missing.hourly_grid_carbon",
+      "label": "深圳逐小时真实碳强度",
+      "value": null,
+      "unit": "kg CO2/kWh",
+      "group": "待实测或待合同",
+      "evidence_type": "unavailable",
+      "source_ids": [
+        "S06",
+        "S07"
+      ],
+      "period": "未标定",
+      "scope": "本次未取得权威可追溯小时序列",
+      "note": "不得将空值当成0",
+      "formula": null
+    },
+    {
+      "id": "missing.site_pv_lcoe",
+      "label": "学校本地PV项目实际LCOE",
+      "value": null,
+      "unit": "CNY/kWh",
+      "group": "待实测或待合同",
+      "evidence_type": "unavailable",
+      "source_ids": [
+        "S10"
+      ],
+      "period": "未标定",
+      "scope": "需项目投资、寿命、运维及发电量资料",
+      "note": "不得将空值当成0",
+      "formula": null
+    },
+    {
+      "id": "missing.delivered_ppa",
+      "label": "可执行绿电零售合同到户价",
+      "value": null,
+      "unit": "CNY/kWh",
+      "group": "待实测或待合同",
+      "evidence_type": "unavailable",
+      "source_ids": [
+        "S05",
+        "S11"
+      ],
+      "period": "未标定",
+      "scope": "需正式合同、服务及偏差结算条款",
+      "note": "不得将空值当成0",
+      "formula": null
+    },
+    {
+      "id": "missing.hourly_green_price",
+      "label": "Market+DR逐小时绿电报价",
+      "value": null,
+      "unit": "CNY/kWh",
+      "group": "待实测或待合同",
+      "evidence_type": "unavailable",
+      "source_ids": [
+        "S11"
+      ],
+      "period": "未标定",
+      "scope": "年度均价不能生成真实逐小时报价与可用量",
+      "note": "不得将空值当成0",
+      "formula": null
+    },
+    {
+      "id": "missing.export_price",
+      "label": "PV余电上网机会成本",
+      "value": null,
+      "unit": "CNY/kWh",
+      "group": "待实测或待合同",
+      "evidence_type": "unavailable",
+      "source_ids": [
+        "S05"
+      ],
+      "period": "未标定",
+      "scope": "取决于并网日期、机制电量和合同；不能用零代替未知",
+      "note": "不得将空值当成0",
+      "formula": null
+    },
+    {
+      "id": "missing.site_pue",
+      "label": "现场PUE",
+      "value": null,
+      "unit": "ratio",
+      "group": "待实测或待合同",
+      "evidence_type": "unavailable",
+      "source_ids": [],
+      "period": "未标定",
+      "scope": "GPU板卡能耗不能由默认倍数变成机房总能耗",
+      "note": "不得将空值当成0",
+      "formula": null
+    },
+    {
+      "id": "missing.carbon_money_price",
+      "label": "碳排放货币化价格",
+      "value": null,
+      "unit": "CNY/tCO2",
+      "group": "待实测或待合同",
+      "evidence_type": "unavailable",
+      "source_ids": [],
+      "period": "未标定",
+      "scope": "本实验分别报告人民币与kgCO2；不设隐含碳税",
+      "note": "不得将空值当成0",
+      "formula": null
+    }
+  ],
+  "sources": {
+    "S01": {
+      "title": "深圳市进一步完善峰谷分时电价政策：深发改〔2021〕1005号",
+      "publisher": "深圳市发展和改革委员会",
+      "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tzgg/content/post_9493597.html",
+      "data_period": "2022-02-01起执行；本次未检索到替代该时段规则的文件",
+      "locator": "正文一（二）、二（一）至（四）",
+      "retrieved_on": "2026-11-25",
+      "archive": "shenzhen_tou_policy.html",
+      "archive_sha256": "6b1f84f29854f3a379edbd8c2647e4fc48cbf035ed5ad7dff9852036d21503af"
+    },
+    "S02": {
+      "title": "深圳市工商业及其他用电峰谷比价关系表",
+      "publisher": "深圳市发展和改革委员会",
+      "url": "https://www.sz.gov.cn/attachment/0/937/937122/9493597.wps",
+      "data_period": "深发改〔2021〕1005号附件1",
+      "locator": "高需求工商业、10 kV高供高计；大量工商业同电压列",
+      "retrieved_on": "2026-11-25",
+      "archive": "shenzhen_tou_ratios.wps",
+      "archive_sha256": "fc56032418db9d9e60355a4547507c6b783cc6498de6333d7fb7e41f5380dfee"
+    },
+    "S03": {
+      "title": "第四监管周期省级电网输配电价：发改价格〔2026〕1077号附件1",
+      "publisher": "国家发展改革委",
+      "url": "https://zfxxgk.ndrc.gov.cn/wap/iteminfo.jsp?id=20643",
+      "data_period": "2026-08-01起执行",
+      "locator": "附件1 PDF第22页，深圳电网；第二类第一档，10 kV高供高计",
+      "retrieved_on": "2026-11-25",
+      "archive": "ndrc_td_2026_primary.pdf",
+      "attachment_url": "https://zfxxgk.ndrc.gov.cn/wap/fileread.jsp?id=7DN0BZ8h2SqNRbdYlzIMBQ%3D%3D&oId=adlVR5KmcrxZ89heXlGswg%3D%3D",
+      "archive_sha256": "5221497528032f3680b84b14413e8ac3e3445682d4bd66e90579727270274038"
+    },
+    "S04": {
+      "title": "广东省电网企业2026年11月代理购电价格表（含汕头到户表）",
+      "publisher": "供电企业公开表／汕头市政府官网公布",
+      "url": "https://www.shantou.gov.cn/attachment/0/162/162493/2580902.pdf",
+      "data_period": "2026-11",
+      "locator": "下方全省购电价格表第4、8行；基金附加组成见备注2；不使用汕头输配电价或汕头峰谷比",
+      "retrieved_on": "2026-11-25",
+      "archive": "guangdong_tariff_202611_web_extract.txt",
+      "archive_type": "web工具读取官方PDF的文本快照；本机直连PDF失败",
+      "applicability": "只取全省统一购电价格、系统运行费及基金附加；深圳输配电价单独取S03",
+      "archive_sha256": "91fe8b7b0a9eb3bae04befe265b8208b2bc26d8cf5a98e2b92db6edf3114bbc9"
+    },
+    "S05": {
+      "title": "我市工商业用户电价在哪里查询？",
+      "publisher": "深圳市发展和改革委员会",
+      "url": "https://www.sz.gov.cn/hdjl/ywzsk/fzggj/jgzcgl/content/post_13057353.html",
+      "data_period": "2026-11-06",
+      "locator": "市场用户合同价、代理购电月度价及南网在线查询入口",
+      "retrieved_on": "2026-11-25",
+      "archive": "shenzhen_tariff_query_notice.html",
+      "archive_sha256": "341cd70ba9906a88c2dff856b89963c4b24f73c16efb34f335b0f902a9a48d18"
+    },
+    "S06": {
+      "title": "2023年电力二氧化碳排放因子",
+      "publisher": "生态环境部、国家统计局",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202512/t20251231_1139517.html",
+      "data_period": "数据2023；公布2025-12-31",
+      "locator": "附件表2南方、表3广东、表4扣除市场化非化石电量",
+      "retrieved_on": "2026-11-25",
+      "archive": "grid_co2_2023.pdf",
+      "attachment_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202512/W020251231726284332528.pdf",
+      "archive_sha256": "d43b60a3eaad9f3fe59ca37c204d3d0e1b6ea52742a092f0d856971a3f018e5a"
+    },
+    "S07": {
+      "title": "2023年电力CO2排放因子官方答记者问",
+      "publisher": "生态环境部",
+      "url": "https://www.mee.gov.cn/ywdt/zbft/202601/t20260105_1139911.shtml",
+      "data_period": "2026-01-05",
+      "locator": "第一问：位置法、市场法及可追溯非化石电量按零核算的条件",
+      "retrieved_on": "2026-11-25",
+      "archive": "grid_co2_explanation.html",
+      "archive_sha256": "2ec5b7d9a569ccd8f6656b8f8efc99a5b213a1db2d9e330422242fcf37a05239"
+    },
+    "S08": {
+      "title": "2024年全国电力碳足迹因子",
+      "publisher": "生态环境部、国家统计局、国家能源局",
+      "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202510/t20251024_1130734.html",
+      "data_period": "数据2024；官网发布2025-10-24",
+      "locator": "附件表1全国、表2光伏、表3输配电",
+      "retrieved_on": "2026-11-25",
+      "archive": "lifecycle_2024.pdf",
+      "attachment_url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/202510/W020251024569470952545.pdf",
+      "archive_sha256": "68aa11aea4c3d14d2ee1c4859ae03552a986fad529bf7bf59136fa2e078e7718"
+    },
+    "S09": {
+      "title": "2024年电力碳足迹因子官方答记者问",
+      "publisher": "生态环境部",
+      "url": "https://www.mee.gov.cn/ywdt/zbft/202510/t20251024_1130763.shtml",
+      "data_period": "2025-10-24",
+      "locator": "输配电已进入全国电力平均碳足迹量化；不可再次机械相加",
+      "retrieved_on": "2026-11-25",
+      "archive": "lifecycle_explanation.html",
+      "archive_sha256": "d3519070973ee777cc19e4e75bba21c5ee44d58491c70415a801037812916f7d"
+    },
+    "S10": {
+      "title": "中国光伏产业发展路线图（2025—2026年）",
+      "publisher": "中国光伏行业协会（CPIA）",
+      "url": "https://www.chinapv.org.cn/StaticPage/Industry/resource_1411.html",
+      "data_period": "2025年基期数据；发布2026-02-13",
+      "locator": "印刷页55–58，PDF第65–68页；工商业分布式CAPEX、O&M、图75及脚注16",
+      "retrieved_on": "2026-11-25",
+      "archive": "cpia_2025_2026.pdf",
+      "attachment_url": "https://www.chinapv.org.cn/html/uploads/files/20260213213747175.pdf",
+      "archive_sha256": "2a0638d07a43f884253676b3ee8a9cad9031246b0265acda436d37a0d464ada4"
+    },
+    "S11": {
+      "title": "广东电力市场年度报告2025",
+      "publisher": "广东电力交易中心有限责任公司",
+      "url": "https://pdf.dfcfw.com/pdf/H3_AP202603191820636877_1.pdf",
+      "data_period": "2026年度交易结果，载于2025年度报告",
+      "locator": "印刷页29（PDF第31页）绿电年度交易",
+      "retrieved_on": "2026-11-25",
+      "archive": "green_exchange_2025.pdf",
+      "hosting_note": "交易中心署名原始PDF的公开镜像；已核对封面和原文页；未取得发布机构可直接下载的原始URL。不是零售合同。",
+      "archive_sha256": "bc9d43fdf470a403722b8f438f6bf46df2cc7cb8d34fdc3d914e4d865d6e0067"
+    },
+    "S12": {
+      "title": "2026年9月全国可再生能源绿色电力证书核发及交易数据",
+      "publisher": "国家能源局",
+      "url": "https://www.nea.gov.cn/20261029/07750da8d7d641d0a50071cdccd3c7e5/c.html",
+      "data_period": "交易2026-09；公布2026-10-29",
+      "locator": "二：单独交易按电量生产年份分组的均价",
+      "retrieved_on": "2026-11-25",
+      "archive": "gec_prices_202609.html",
+      "archive_sha256": "c6a3a6212cedd969e17620812e14dd071c08c90932f0255d674538e1570ef242"
+    },
+    "S13": {
+      "title": "可再生能源绿色电力证书管理实施细则（试行）",
+      "publisher": "国家能源局；河南监管办公室转发",
+      "url": "https://henb.nea.gov.cn/xxgk/zcfg/202602/t20260203_295284.html",
+      "data_period": "国能发资质规〔2025〕107号；2026年公开",
+      "locator": "第十六条：每1000 kWh核发一个；核销及环境属性规则",
+      "retrieved_on": "2026-11-25",
+      "archive": "gec_rules_2026.html",
+      "archive_sha256": "23e95bfe93de2f47a8efe9d7a6edf808aa8502f27025b8bd52f3a522b4e4ba9e"
+    },
+    "S14": {
+      "title": "非化石能源电力消费核算指南（试行）",
+      "publisher": "国家发展改革委等五部门",
+      "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202606/t20260601_1405631.html",
+      "data_period": "用于2026及以后核算年度",
+      "locator": "正文（四）至（七），附件3：物理、交易、分摊，核销年度和认定上限",
+      "retrieved_on": "2026-11-25",
+      "archive": "nonfossil_accounting_2026.pdf",
+      "attachment_url": "https://www.ndrc.gov.cn/xwdt/tzgg/202606/P020260601601642717181.pdf",
+      "archive_sha256": "c3d78a4b091d9e4c805a55e7ff8457c98e17775e719d4e54b9620ba13b5ce2c1"
+    },
+    "S15": {
+      "title": "非化石能源电力消费核算20问",
+      "publisher": "国家能源局",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202606/t20260601_1405604.html",
+      "data_period": "2026-06-01",
+      "locator": "附件：与碳排放核算等应用的衔接；不把非化石占比等同于小时物理供能",
+      "retrieved_on": "2026-11-25",
+      "archive": "nonfossil_qa_2026.pdf",
+      "attachment_url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202606/P020260601583824948005.pdf",
+      "archive_sha256": "74131d3b2a10425471bf3315dff357ff2b0caa96a1e6d2f08eb97791047415d9"
+    },
+    "S16": {
+      "title": "广东首个垃圾填埋场光伏项目并网发电",
+      "publisher": "深圳市政府官网；深圳特区报",
+      "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/tpxw/content/post_12160507.html",
+      "data_period": "2025-05-07项目报道",
+      "locator": "深圳宝安老虎坑：13 MW、预计年发电约1400万kWh；只用于量级旁证",
+      "retrieved_on": "2026-11-25",
+      "archive": "shenzhen_pv_example.html",
+      "archive_sha256": "6e549e608f4f76d1bfe926797b828a94f6bd53b103d605b7d2fec97227fdf4b3"
+    }
+  },
+  "tou": {
+    "valley": [
+      [
+        0,
+        8
+      ]
+    ],
+    "peak": [
+      [
+        10,
+        12
+      ],
+      [
+        14,
+        19
+      ]
+    ],
+    "critical": [
+      [
+        11,
+        12
+      ],
+      [
+        15,
+        17
+      ]
+    ],
+    "critical_months": [
+      7,
+      8,
+      9
+    ],
+    "critical_other_days": "next-day Guangzhou forecast high >=35C as prescribed in S01; explicitly supply daily flag"
+  }
+}
