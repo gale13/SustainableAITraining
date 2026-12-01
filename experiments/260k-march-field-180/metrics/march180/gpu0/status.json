@@ -1,0 +1,21 @@
+{
+  "phase": "complete",
+  "pid": 1238560,
+  "gpu": 0,
+  "uuid": "GPU0",
+  "policy": "Grid",
+  "unix": 1795846855.1448035,
+  "tasks": 180,
+  "epochs": 720,
+  "totals": {
+    "seconds": 134477.75272779725,
+    "demand_j": 75648661.60899968,
+    "green_kwh": 0.0,
+    "green_paid_cny": 0.0,
+    "cost_cny": 15.795330034313322,
+    "carbon_kg": 12.809840032457021
+  },
+  "DWAE": 0.23740556983602662,
+  "within_DWAE": true,
+  "within_deadline": true
+}

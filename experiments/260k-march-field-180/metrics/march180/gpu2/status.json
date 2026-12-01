@@ -1,0 +1,21 @@
+{
+  "phase": "complete",
+  "pid": 1238563,
+  "gpu": 2,
+  "uuid": "GPU2",
+  "policy": "Market+DR (PV)",
+  "unix": 1795858238.0002122,
+  "tasks": 180,
+  "epochs": 720,
+  "totals": {
+    "seconds": 145860.51455120742,
+    "demand_j": 74772592.30600025,
+    "green_kwh": 2.333166014298028,
+    "green_paid_cny": 1.9220857685773374,
+    "cost_cny": 15.558670188966646,
+    "carbon_kg": 11.239194294833286
+  },
+  "DWAE": 0.23738172232267968,
+  "within_DWAE": true,
+  "within_deadline": true
+}

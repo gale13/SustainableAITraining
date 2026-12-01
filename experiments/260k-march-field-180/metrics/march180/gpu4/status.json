@@ -1,0 +1,21 @@
+{
+  "phase": "complete",
+  "pid": 1238565,
+  "gpu": 4,
+  "uuid": "GPU4",
+  "policy": "LYA",
+  "unix": 1796095505.5990243,
+  "tasks": 180,
+  "epochs": 720,
+  "totals": {
+    "seconds": 383127.5172707718,
+    "demand_j": 108881724.38399658,
+    "green_kwh": 16.92362020088934,
+    "green_paid_cny": 0.0,
+    "cost_cny": 10.861454032143586,
+    "carbon_kg": 8.120666454561933
+  },
+  "DWAE": 0.2343924037061311,
+  "within_DWAE": true,
+  "within_deadline": true
+}

@@ -1,5 +1,9 @@
 # Sustainable AI Training — profiling experiments
 
+## Section 5.1 field experiment: 180 tasks per policy
+
+[Five measured policies, per-epoch records, paper figure and reproduction instructions](experiments/260k-march-field-180/README.md) · [Raw GPU telemetry and 900 checkpoints](https://github.com/gale13/SustainableAITraining/releases/tag/section51_march180_field_2026_12_02)
+
 ## Section 5.1 winter field experiment
 
 [Eight real GPU runs, baseline comparison, code and paper figure](experiments/260k-winter-field-20261130/README.md) · [Raw telemetry and 240 checkpoints](https://github.com/gale13/SustainableAITraining/releases/tag/section51_winter_field_2026_11_30)

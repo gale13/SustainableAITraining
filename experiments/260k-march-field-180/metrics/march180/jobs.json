@@ -1,0 +1,35 @@
+{
+  "started": 1795712296.1605847,
+  "jobs": [
+    {
+      "gpu": 0,
+      "uuid": "GPU0",
+      "policy": "Grid",
+      "pid": 1238560
+    },
+    {
+      "gpu": 1,
+      "uuid": "GPU1",
+      "policy": "Market",
+      "pid": 1238562
+    },
+    {
+      "gpu": 2,
+      "uuid": "GPU2",
+      "policy": "Market+DR (PV)",
+      "pid": 1238563
+    },
+    {
+      "gpu": 3,
+      "uuid": "GPU3",
+      "policy": "Market+DR (firm)",
+      "pid": 1238564
+    },
+    {
+      "gpu": 4,
+      "uuid": "GPU4",
+      "policy": "LYA",
+      "pid": 1238565
+    }
+  ]
+}

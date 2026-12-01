@@ -1,0 +1,107 @@
+{
+  "calendar_origin": "2026-03-14T08:00:00+08:00",
+  "market_dr_budget_cny": 3.692215479779034,
+  "same_seed_initial_weights_and_epoch_orders": true,
+  "runs": [
+    {
+      "gpu": 0,
+      "policy": "Grid",
+      "tasks": 180,
+      "epochs": 720,
+      "seconds": 134477.75272779725,
+      "demand_j": 75648661.60899968,
+      "green_kwh": 0.0,
+      "green_paid_cny": 0.0,
+      "cost_cny": 15.795330034313322,
+      "carbon_kg": 12.809840032457021,
+      "DWAE": 0.23740556983602662,
+      "within_DWAE": true,
+      "within_deadline": true,
+      "finish_beijing": "2026-11-28T14:20:55+08:00",
+      "replay_finish": "2026-03-15T21:21:17+08:00",
+      "metered_intervals": {
+        "counter": 279135
+      }
+    },
+    {
+      "gpu": 1,
+      "policy": "Market",
+      "tasks": 180,
+      "epochs": 720,
+      "seconds": 135566.22145825997,
+      "demand_j": 76282879.58200069,
+      "green_kwh": 6.356906631833258,
+      "green_paid_cny": 3.81775946974684,
+      "cost_cny": 14.961776773068914,
+      "carbon_kg": 9.042063993119735,
+      "DWAE": 0.23738085986745583,
+      "within_DWAE": true,
+      "within_deadline": true,
+      "finish_beijing": "2026-11-28T14:39:04+08:00",
+      "replay_finish": "2026-03-15T21:39:26+08:00",
+      "metered_intervals": {
+        "counter": 281289
+      }
+    },
+    {
+      "gpu": 2,
+      "policy": "Market+DR (PV)",
+      "tasks": 180,
+      "epochs": 720,
+      "seconds": 145860.51455120742,
+      "demand_j": 74772592.30600025,
+      "green_kwh": 2.333166014298028,
+      "green_paid_cny": 1.9220857685773374,
+      "cost_cny": 15.558670188966646,
+      "carbon_kg": 11.239194294833286,
+      "DWAE": 0.23738172232267968,
+      "within_DWAE": true,
+      "within_deadline": true,
+      "finish_beijing": "2026-11-28T17:30:38+08:00",
+      "replay_finish": "2026-03-16T00:31:00+08:00",
+      "metered_intervals": {
+        "counter": 301820
+      }
+    },
+    {
+      "gpu": 3,
+      "policy": "Market+DR (firm)",
+      "tasks": 180,
+      "epochs": 720,
+      "seconds": 142202.94947805628,
+      "demand_j": 77854131.49999793,
+      "green_kwh": 5.8214193583276606,
+      "green_paid_cny": 3.692215479779034,
+      "cost_cny": 16.442855967151697,
+      "carbon_kg": 9.634562359830117,
+      "DWAE": 0.23740497571378805,
+      "within_DWAE": true,
+      "within_deadline": true,
+      "finish_beijing": "2026-11-28T16:29:41+08:00",
+      "replay_finish": "2026-03-15T23:30:02+08:00",
+      "metered_intervals": {
+        "counter": 294531
+      }
+    },
+    {
+      "gpu": 4,
+      "policy": "LYA",
+      "tasks": 180,
+      "epochs": 720,
+      "seconds": 383127.5172707718,
+      "demand_j": 108881724.38399658,
+      "green_kwh": 16.92362020088934,
+      "green_paid_cny": 0.0,
+      "cost_cny": 10.861454032143586,
+      "carbon_kg": 8.120666454561933,
+      "DWAE": 0.2343924037061311,
+      "within_DWAE": true,
+      "within_deadline": true,
+      "finish_beijing": "2026-12-01T11:25:05+08:00",
+      "replay_finish": "2026-03-18T18:25:27+08:00",
+      "metered_intervals": {
+        "counter": 781994
+      }
+    }
+  ]
+}
