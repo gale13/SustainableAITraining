@@ -1,0 +1,131 @@
+[
+  {
+    "gpu": 2,
+    "status": {
+      "phase": "complete",
+      "pid": 3960775,
+      "gpu": 2,
+      "uuid": "GPU2",
+      "policy": "Market+DR (firm)",
+      "calendar_origin": "2026-01-01T07:00:00+08:00",
+      "unix": 1796312192.1846209,
+      "tasks": 30,
+      "epochs": 120,
+      "totals": {
+        "seconds": 24494.450674647465,
+        "demand_j": 12358131.643999908,
+        "green_kwh": 0.9428996454762817,
+        "green_paid_cny": 0.6153932544042016,
+        "cost_cny": 2.645778244708476,
+        "carbon_kg": 1.517852001168334
+      },
+      "DWAE": 0.23752979783763567,
+      "within_DWAE": true,
+      "within_budget": true
+    },
+    "rows": 120,
+    "sequence_complete": true,
+    "completed_tasks": 30,
+    "completion_markers_ok": true,
+    "totals": {
+      "seconds": 24494.450674647465,
+      "demand_j": 12358131.643999908,
+      "green_kwh": 0.9428996454762817,
+      "green_paid_cny": 0.6153932544042016,
+      "cost_cny": 2.645778244708476,
+      "carbon_kg": 1.517852001168334
+    },
+    "sums_match": true,
+    "dwae": 0.2375297978376356,
+    "batches": {
+      "32": 1,
+      "128": 119
+    }
+  },
+  {
+    "gpu": 3,
+    "status": {
+      "phase": "complete",
+      "pid": 3960776,
+      "gpu": 3,
+      "uuid": "GPU3",
+      "policy": "Market+DR (firm)",
+      "calendar_origin": "2026-02-13T07:00:00+08:00",
+      "unix": 1796311741.273969,
+      "tasks": 30,
+      "epochs": 120,
+      "totals": {
+        "seconds": 24043.734171403572,
+        "demand_j": 12943038.205999922,
+        "green_kwh": 0.9572244694821002,
+        "green_paid_cny": 0.6153932544042016,
+        "cost_cny": 2.7705730280815257,
+        "carbon_kg": 1.608163766286385
+      },
+      "DWAE": 0.23755848102388044,
+      "within_DWAE": true,
+      "within_budget": true
+    },
+    "rows": 120,
+    "sequence_complete": true,
+    "completed_tasks": 30,
+    "completion_markers_ok": true,
+    "totals": {
+      "seconds": 24043.734171403572,
+      "demand_j": 12943038.205999922,
+      "green_kwh": 0.9572244694821002,
+      "green_paid_cny": 0.6153932544042016,
+      "cost_cny": 2.7705730280815257,
+      "carbon_kg": 1.608163766286385
+    },
+    "sums_match": true,
+    "dwae": 0.23755848102388033,
+    "batches": {
+      "32": 1,
+      "128": 119
+    }
+  },
+  {
+    "gpu": 4,
+    "status": {
+      "phase": "complete",
+      "pid": 3960778,
+      "gpu": 4,
+      "uuid": "GPU4",
+      "policy": "Market+DR (PV)",
+      "calendar_origin": "2026-01-01T07:00:00+08:00",
+      "unix": 1796311954.8419116,
+      "tasks": 30,
+      "epochs": 120,
+      "totals": {
+        "seconds": 24257.01793623343,
+        "demand_j": 12881830.306999957,
+        "green_kwh": 0.7001700735835112,
+        "green_paid_cny": 0.5568508183484894,
+        "cost_cny": 2.7465337658225324,
+        "carbon_kg": 1.7544995884621515
+      },
+      "DWAE": 0.23734232564513794,
+      "within_DWAE": true,
+      "within_budget": true
+    },
+    "rows": 120,
+    "sequence_complete": true,
+    "completed_tasks": 30,
+    "completion_markers_ok": true,
+    "totals": {
+      "seconds": 24257.01793623343,
+      "demand_j": 12881830.306999957,
+      "green_kwh": 0.7001700735835112,
+      "green_paid_cny": 0.5568508183484894,
+      "cost_cny": 2.7465337658225324,
+      "carbon_kg": 1.7544995884621515
+    },
+    "sums_match": true,
+    "dwae": 0.23734232564513794,
+    "batches": {
+      "128": 119,
+      "32": 1
+    }
+  }
+]

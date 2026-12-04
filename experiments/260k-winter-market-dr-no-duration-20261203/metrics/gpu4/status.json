@@ -1,0 +1,22 @@
+{
+  "phase": "complete",
+  "pid": 3960778,
+  "gpu": 4,
+  "uuid": "GPU4",
+  "policy": "Market+DR (PV)",
+  "calendar_origin": "2026-01-01T07:00:00+08:00",
+  "unix": 1796311954.8419116,
+  "tasks": 30,
+  "epochs": 120,
+  "totals": {
+    "seconds": 24257.01793623343,
+    "demand_j": 12881830.306999957,
+    "green_kwh": 0.7001700735835112,
+    "green_paid_cny": 0.5568508183484894,
+    "cost_cny": 2.7465337658225324,
+    "carbon_kg": 1.7544995884621515
+  },
+  "DWAE": 0.23734232564513794,
+  "within_DWAE": true,
+  "within_budget": true
+}
